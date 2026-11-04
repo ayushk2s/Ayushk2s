@@ -9,13 +9,13 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=2E86FF&center=true&vCenter=true&width=800&lines=Building+systematic+trading+strategies;Researching+momentum%2C+volatility+%26+correlation;Shipping+AI%2FML+%2B+Flutter+%2B+Robotics+projects;Independent+Researcher+%26+Algorithm+Developer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=2E86FF&center=true&vCenter=true&width=800&lines=Founder+%40+Amstos;Building+systematic+trading+strategies;Researching+momentum%2C+volatility+%26+correlation;Shipping+AI%2FML+%2B+Flutter+%2B+Robotics+projects;Independent+Researcher+%26+Algorithm+Developer" alt="Typing SVG" />
 
 </div>
 
 <br/>
 
-> 🔭 **Currently:** Independent Researcher & Algorithm Developer
+> 🔭 **Currently:** Founder @ [Amstos](https://amstos.com/) · Independent Researcher & Algorithm Developer
 > 🧪 **Independent research:** systematic trading, quantitative finance, AI/ML, robotics & embedded systems
 > 📍 Building in public — documenting the journey through code, research, and experimentation
 
@@ -29,7 +29,7 @@
 - 🤖 Exploring **AI/ML, reinforcement learning, robotics & autonomous systems**
 - ⚙️ Learning **C++** for deeper systems and robotics development
 - 📊 Researching **momentum, volatility, correlation, portfolio construction and systematic strategies**
-- 🏗️ Founder & builder of **Civonix**, a quantitative portfolio intelligence/tracking project
+- 🏗️ Founder of **[Amstos](https://amstos.com/)** — a crypto portfolio analytics platform: read-only exchange analysis, 20+ risk/performance metrics, and an AI analyst that explains what's costing you money
 - 🔬 Conducting independent research in **quantitative finance and algorithmic trading**
 - 🚀 Interested in building technology companies around **AI, autonomous systems and advanced engineering**
 
@@ -70,16 +70,26 @@ I have researched strategies across **equities and digital assets**, with an emp
 
 ---
 
+## 🧪 Recent Research
+
+- **[CRYPTO-OPTIONS-LATENCY-ARB](https://github.com/ayushk2s/CRYPTO-OPTIONS-LATENCY-ARB)** — Tested whether Binance/Bybit BTC/ETH options lag Deribit enough to trade, via a four-gate test and 236K+ simulated trades. **Verdict: no edge** — the lag is statistically real (p < 0.005) but worth ~$1/contract against ~$54 in realistic retail costs.
+- **[crypto-momentum-survivorship-audit](https://github.com/ayushk2s/crypto-momentum-survivorship-audit-CRYPTO_XSMOM-)** — Pre-registered audit of a crypto momentum strategy: Sharpe falls materially once survivorship-biased data is replaced with a proper point-in-time universe.
+- **[crypto-agent-reverse-engineering](https://github.com/ayushk2s/crypto-agent-reverse-engineering)** — Reverse-engineered a third-party crypto trading agent, with an independent Binance perpetuals backtester and bias audits.
+
+---
+
 ## 🚀 Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🧮 Civonix
-A **quantitative portfolio intelligence and tracking platform** for analyzing and monitoring investment portfolios.
+### 🧮 [Amstos](https://amstos.com/)
+A **crypto portfolio analytics platform** — "Know why you're losing money." Read-only exchange access, 20+ metrics (Sharpe, Sortino, drawdown, VaR), behavioral-pattern detection, and an AI analyst that explains every number.
 
-**Focus:** Portfolio tracking • Quantitative analytics • Strategy monitoring • Financial data • Systematic investing
+**Focus:** Portfolio analytics • Risk/performance metrics • Behavioral insights • AI-explained results
+
+
 
 </td>
 <td width="50%" valign="top">
