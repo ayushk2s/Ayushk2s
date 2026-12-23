@@ -66,7 +66,7 @@ One of my primary areas of work is **systematic quantitative trading** — devel
 
 📊 Momentum & trend following &nbsp;•&nbsp; 🔄 Multi-strategy portfolio rotation &nbsp;•&nbsp; 📉 Volatility targeting &nbsp;•&nbsp; 🔗 Correlation-based strategies &nbsp;•&nbsp; 💰 Portfolio construction &nbsp;•&nbsp; ⚖️ Risk/reward optimization &nbsp;•&nbsp; 📈 Leverage-aware strategies &nbsp;•&nbsp; 🧪 Backtesting & statistical validation &nbsp;•&nbsp; 🌎 Multi-asset systematic investing &nbsp;•&nbsp; 🪙 Crypto quantitative trading
 
-I have researched strategies across **equities and digital assets**, with an emphasis on systematic decision-making rather than discretionary trading. Some of my historical backtests have produced **40%+ CAGR and ~63% CAGR results** — research/backtest figures, not claims of guaranteed or live performance.
+I have researched strategies across **equities and digital assets**, with an emphasis on systematic decision-making rather than discretionary trading. Some of my historical backtests have produced **40%+ CAGR results** — research/backtest figures, not claims of guaranteed or live performance.
 
 ---
 
