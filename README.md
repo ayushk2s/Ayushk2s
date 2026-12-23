@@ -9,13 +9,13 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=2E86FF&center=true&vCenter=true&width=800&lines=Founder+%40+Amstos;Building+systematic+trading+strategies;Researching+momentum%2C+volatility+%26+correlation;Shipping+AI%2FML+%2B+Flutter+%2B+Robotics+projects;Independent+Researcher+%26+Algorithm+Developer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=2E86FF&center=true&vCenter=true&width=800&lines=Founder+%40+vasvion;Building+systematic+trading+strategies;Researching+momentum%2C+volatility+%26+correlation;Shipping+AI%2FML+%2B+Flutter+%2B+Robotics+projects;Independent+Researcher+%26+Algorithm+Developer" alt="Typing SVG" />
 
 </div>
 
 <br/>
 
-> 🔭 **Currently:** Founder @ [Amstos](https://amstos.com/) · Independent Researcher & Algorithm Developer
+> 🔭 **Currently:** Founder @ [vasvion](https://vasvion.com/) · Independent Researcher & Algorithm Developer
 > 🧪 **Independent research:** systematic trading, quantitative finance, AI/ML, robotics & embedded systems
 > 📍 Building in public — documenting the journey through code, research, and experimentation
 
@@ -29,7 +29,7 @@
 - 🤖 Exploring **AI/ML, reinforcement learning, robotics & autonomous systems**
 - ⚙️ Learning **C++** for deeper systems and robotics development
 - 📊 Researching **momentum, volatility, correlation, portfolio construction and systematic strategies**
-- 🏗️ Founder of **[Amstos](https://amstos.com/)** — a crypto portfolio analytics platform: read-only exchange analysis, 20+ risk/performance metrics, and an AI analyst that explains what's costing you money
+- 🏗️ Founder of **[vasvion](https://vasvion.com/)** — a crypto portfolio analytics platform: read-only exchange analysis, 20+ risk/performance metrics, and an AI analyst that explains what's costing you money
 - 🔬 Conducting independent research in **quantitative finance and algorithmic trading**
 - 🚀 Interested in building technology companies around **AI, autonomous systems and advanced engineering**
 
@@ -84,7 +84,7 @@ I have researched strategies across **equities and digital assets**, with an emp
 <tr>
 <td width="50%" valign="top">
 
-### 🧮 [Amstos](https://amstos.com/)
+### 🧮 [vasvion](https://vasvion.com/)
 A **crypto portfolio analytics platform** — "Know why you're losing money." Read-only exchange access, 20+ metrics (Sharpe, Sortino, drawdown, VaR), behavioral-pattern detection, and an AI analyst that explains every number.
 
 **Focus:** Portfolio analytics • Risk/performance metrics • Behavioral insights • AI-explained results
